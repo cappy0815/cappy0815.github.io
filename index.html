@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Projekte von cappy0815: BambuWatch, Claude Limits, Charge Monitor, Player, SpyMon, NRW Hockey Liveticker, eGrep Notes und Soundboard.">
+<meta name="description" content="Projekte von cappy0815: BambuWatch, Claude Limits, Charge Monitor, Player, SpyMon, NRW Hockey Liveticker, eGrep Notes, Soundboard und das Browserspiel Rift City.">
 <style>
 @font-face{font-family:"Archivo";src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -171,7 +171,7 @@ footer .stat-note a { color: inherit; }
 
 abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor: help; letter-spacing: .04em; }
 .toc { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 24px; max-width: 760px; }
-.toc li.g-druck { grid-row: 1; grid-column: 1; } .toc li.g-ai { grid-row: 2; grid-column: 1; } .toc li.g-handy { grid-row: 3; } .toc li.g-hockey { grid-row: 4; }
+.toc li.g-druck { grid-row: 1; grid-column: 1; } .toc li.g-ai { grid-row: 2; grid-column: 1; } .toc li.g-handy { grid-row: 3; } .toc li.g-hockey { grid-row: 4; } .toc li.g-spiel { grid-row: 5; grid-column: 1; }
 @media (max-width: 560px) { .toc { grid-template-columns: 1fr; } .toc li[class*="g-"] { grid-row: auto; } }
 .legal { max-width: 70ch; color: var(--muted); font-size: .93rem; padding-top: 18px; }
 .legal p { margin: 0 0 10px; }
@@ -181,7 +181,7 @@ abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor:
 .toc span { color: var(--muted); font-size: .88rem; }
 .project { scroll-margin-top: 16px; }
 .shot { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 8px; border: 1px solid var(--line); margin: 4px 0 16px; }
-.g-druck { --g: var(--red); } .g-ai { --g: var(--ink); } .g-hockey { --g: var(--blue); } .g-handy { --g: var(--red); }
+.g-druck { --g: var(--red); } .g-ai { --g: var(--ink); } .g-hockey { --g: var(--blue); } .g-handy { --g: var(--red); } .g-spiel { --g: var(--red); }
 .group[class*="g-"] .group-head { border-bottom-color: var(--g); }
 .group[class*="g-"] .group-head h2 { color: var(--g); }
 .group[class*="g-"] .body li::marker { color: var(--g); }
@@ -207,7 +207,7 @@ abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor:
       <h1 class="handle">cappy<span>0815</span><span class="tld">.de</span></h1>
       <div class="rink" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
-    <p class="lede">Windows-Tools und Android-Apps ...<br> rund um 3D-Druck, Eishockey und den Arbeitsalltag am Rechner.<br>Entwickelt von <abbr class="mn" title="Michael Nowak">MCHLNWK</abbr> gemeinsam mit dem KI-Assistenten Justus Jonas.</p>
+    <p class="lede">Windows-Tools und Android-Apps ...<br> rund um 3D-Druck, Eishockey und den Arbeitsalltag am Rechner.<br>Dazu ein 3D-Spiel für den Browser.<br>Entwickelt von <abbr class="mn" title="Michael Nowak">MCHLNWK</abbr> gemeinsam mit dem KI-Assistenten Justus Jonas.</p>
     <p class="lede">Private Projekte, kostenlos nutzbar und ohne Gewähr. Quellcode, Versionen und Downloads auf <a href="https://github.com/cappy0815" target="_blank" rel="noopener">GitHub · cappy0815</a>.</p>
 
         
@@ -220,6 +220,7 @@ abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor:
       <li class="g-hockey"><a href="#liveticker">NRW Hockey Liveticker</a><span>Eishockey · Live-Ergebnisse</span></li>
       <li class="g-hockey"><a href="#egrep-notes">eGrep Notes</a><span>Eishockey · Spielnotizen</span></li>
       <li class="g-hockey"><a href="#soundboard">Soundboard</a><span>Eishockey · Hallenmusik</span></li>
+      <li class="g-spiel"><a href="#riftcity">Rift City</a><span>Spiel · 3D im Browser</span></li>
     </ul>
   </header>
 
@@ -479,7 +480,7 @@ abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor:
           <a class="btn" href="downloads/HockeyScout-v1.11.apk" download>APK herunterladen <small>v1.11</small></a>
           <a class="btn ghost" href="https://github.com/cappy0815/HockeyScout" target="_blank" rel="noopener">Quellcode auf GitHub</a>
           <a class="btn ghost" href="https://github.com/cappy0815/HockeyScout/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
-          <p class="note" style="flex-basis:100%;margin:6px 0 0;border:0;padding:0;font-family:var(--font-mono);font-size:.75rem;overflow-wrap:anywhere">eb76be67126ead1a484a91ab5b1a6a202325ef7aa0f71a78261a97afd033c4a3-256: eb76be67126ead1a484a91ab5b1a6a202325ef7aa0f71a78261a97afd033c4a3</p>
+          <p class="note" style="flex-basis:100%;margin:6px 0 0;border:0;padding:0;font-family:var(--font-mono);font-size:.75rem;overflow-wrap:anywhere">SHA-256: eb76be67126ead1a484a91ab5b1a6a202325ef7aa0f71a78261a97afd033c4a3</p>
         </div>
       </div>
     </article>
@@ -505,6 +506,43 @@ abbr.mn { text-decoration: none; border-bottom: 1px dotted var(--muted); cursor:
           <a class="btn" href="downloads/Soundboard-v0.14.apk" download>APK herunterladen <small>v0.14</small></a>
           <a class="btn ghost" href="https://github.com/cappy0815/soundboard" target="_blank" rel="noopener">Quellcode auf GitHub</a>
           <p class="note" style="flex-basis:100%;margin:6px 0 0;border:0;padding:0;font-family:var(--font-mono);font-size:.75rem;overflow-wrap:anywhere">SHA-256: a547b1f64b379b70a546733d0e5ace22e055631595c611212d64957419d20950</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="group g-spiel" aria-labelledby="g-spiel">
+    <div class="group-head">
+      <h2 id="g-spiel">Spiele</h2>
+      <p>3D-Spiel im Browser, ohne Installation</p>
+    </div>
+
+    <article class="project" id="riftcity">
+      <div class="meta">
+        <h3>Rift City</h3>
+        <div class="chips"><span class="chip">Browser</span><span class="chip">Windows · v1.4</span></div>
+        <span class="state">Online spielbar</span>
+      </div>
+      <div class="body">
+        <p class="what">Ein 3D-Spiel im Browser: Mit zwei verbundenen Portalen unterwegs in der sonnigen Küstenstadt Palmera Bay, mit Strand, Hafen, Park und dem Palmera Valley im Hinterland.</p>
+        <img class="shot" src="bilder/riftcity.webp" width="1152" height="648" loading="lazy" alt="Rift City: Spielfigur mit dem Portal-Launcher auf einem Platz mit Palmen in der Abendsonne">
+        <ul>
+          <li>Portal-Launcher: zwei Portale an Wände setzen und hindurchgehen, Rätsel lösen, Dächer erreichen</li>
+          <li>Missionen und Nebenaufgaben; verdientes Geld geht für Burger, den eigenen E-Roller, Karussellfahrten und das Penthouse drauf</li>
+          <li>Elf Figuren zur Auswahl, Kleiderschrank mit Outfits</li>
+          <li>Lebendige Stadt mit Verkehr, Passanten, Tieren, Tag und Nacht</li>
+          <li>Handy im Spiel mit Apps für Fotos, Schrittzähler, Roller und Fahrdienst</li>
+          <li>Mehrspieler im Heimnetz über die Windows-EXE</li>
+          <li>Spielstand bleibt im Browser, neue Versionen meldet das Spiel selbst</li>
+        </ul>
+        <p class="note">Läuft in aktuellen Desktop-Browsern (Chrome oder Edge empfohlen), gespielt wird mit Tastatur und Maus. Startet auf Englisch, Deutsch lässt sich in den Einstellungen umstellen. Die Windows-EXE startet das Spiel im Vollbild und enthält den Mehrspieler-Server, sie braucht Internet sowie Edge oder Chrome.</p>
+        <p class="note">Eigenständiges Fanprojekt ohne Verbindung zu den Herstellern der Spiele, an die es angelehnt ist; Orte und Marken sind erfunden. Figuren und Animationen: Microsoft Rocketbox (MIT-Lizenz).</p>
+        <div class="actions">
+          <a class="btn" href="https://cappy0815.github.io/riftcity/" target="_blank" rel="noopener">Im Browser spielen</a>
+          <a class="btn ghost" href="downloads/RiftCity-v1.4.zip" download>Windows-EXE (ZIP) <small>v1.4</small></a>
+          <a class="btn ghost" href="https://cappy0815.github.io/riftcity/download/RiftCity-Trailer.mp4" target="_blank" rel="noopener">Trailer ansehen</a>
+          <a class="btn ghost" href="https://github.com/cappy0815/riftcity" target="_blank" rel="noopener">Quellcode auf GitHub</a>
+          <p class="note" style="flex-basis:100%;margin:6px 0 0;border:0;padding:0;font-family:var(--font-mono);font-size:.75rem;overflow-wrap:anywhere">SHA-256: 18afd6b2cddfa43c8bac0b41c67b73446191ea9f419ebdddf23c63ffc6af3d5e</p>
         </div>
       </div>
     </article>
